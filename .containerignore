@@ -1,0 +1,13 @@
+.git*
+/build
+*.o
+__pycache__/
+*.pyc
+.ci-farm*/
+
+# piglit
+a.out
+*.bin
+generated_tests/cl
+generated_tests/vulkan
+CMakeCache.txt
