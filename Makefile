@@ -36,4 +36,4 @@ test:
 
 clean:
 	rm -rf mesa_earthqaic
-	rm -rf pitlit
+	rm -rf piglit
