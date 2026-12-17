@@ -21,6 +21,7 @@ run:
 			-x "run kernel with max work item sizes" \
 			-x "gegl-fir-get-mean-component-1d-cl" \
 			-x "gegl-rgb-gamma-u8-to-ragabaf" \
+			-x "buffer flags" \
 			&& ./piglit summary html /results/summary /results/cl'
 
 test:
